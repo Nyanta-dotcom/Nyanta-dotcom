@@ -1,0 +1,107 @@
+<svg fill="none" viewBox="0 0 580 226" width="580" height="226" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        .card {
+          width: 580px;
+          height: 218px;
+          border-radius: 10px;
+          background: linear-gradient(160deg, #171C1B 0%, #131716 100%);
+          border: 1px solid #303835;
+          font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+          color: #E6EDF3;
+          padding: 20px 22px 18px 22px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+        .top {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+        }
+        .title-group {
+          display: flex;
+          align-items: center;
+          gap: 11px;
+        }
+        .icon-wrap {
+          width: 30px;
+          height: 30px;
+          border-radius: 7px;
+          background: rgba(226, 168, 87, 0.12);
+          border: 1px solid rgba(226, 168, 87, 0.28);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+        }
+        .icon-wrap img { width: 17px; height: 17px; display: block; }
+        .title {
+          font-size: 18px;
+          font-weight: 700;
+          color: #F2EDE4;
+          letter-spacing: -0.2px;
+        }
+        .ext { width: 15px; height: 15px; opacity: 0.72; display: block; }
+        .desc {
+          margin-top: 10px;
+          font-size: 13.8px;
+          line-height: 1.5;
+          color: #A6B0AC;
+        }
+        .bottom {
+          display: flex;
+          flex-direction: column;
+          gap: 11px;
+        }
+        .tags {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 6px;
+        }
+        .tag {
+          font-size: 11.8px;
+          font-weight: 600;
+          padding: 3px 9px;
+          border-radius: 6px;
+          border: 1px solid transparent;
+          line-height: 1.3;
+        }
+        .footer {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding-top: 9px;
+          border-top: 1px solid rgba(237, 231, 220, 0.08);
+          font-size: 12px;
+        }
+        .meta-l { color: #8B9591; font-weight: 500; }
+        .meta-r { color: #E2A857; font-weight: 600; }
+      </style>
+
+      <div class="card">
+        <div>
+          <div class="top">
+            <div class="title-group">
+              <div class="icon-wrap"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTJBODU3IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgeD0iMiIgeT0iNiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjEyIiByeD0iNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0UyQTg1NyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik02IDEyaDRNOCAxMHY0Ii8+PGNpcmNsZSBjeD0iMTUuNSIgY3k9IjExIiByPSIxLjIiIGZpbGw9IiNFMkE4NTciLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjEzIiByPSIxLjIiIGZpbGw9IiNFMkE4NTciLz48L3N2Zz4=" alt="" /></div>
+              <div class="title">Sông Hàn: Bảy Đêm</div>
+            </div>
+            <img class="ext" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOEI5NDlFIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTggMTN2NmEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY4YTIgMiAwIDAgMSAyLTJoNiIvPjxwb2x5bGluZSBmaWxsPSJub25lIiBzdHJva2U9IiM4Qjk0OUUiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHBvaW50cz0iMTUgMyAyMSAzIDIxIDkiLz48bGluZSBzdHJva2U9IiM4Qjk0OUUiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHgxPSIxMCIgeTE9IjE0IiB4Mj0iMjEiIHkyPSIzIi8+PC9zdmc+" alt="" />
+          </div>
+          <div class="desc">Vietnamese detective horror game in the browser. Investigate clues while the lights are on, hide when they go out. Pixel art and audio are generated purely in code.</div>
+        </div>
+
+        <div class="bottom">
+          <div class="tags"><span class="tag" style="background:rgba(240,219,79,0.14); color:#F3DF6D; border-color:rgba(240,219,79,0.28);">JavaScript</span><span class="tag" style="background:rgba(226,168,87,0.15); color:#EBC07E; border-color:rgba(226,168,87,0.32);">Web Audio API</span><span class="tag" style="background:rgba(130,116,255,0.16); color:#B5ACFF; border-color:rgba(130,116,255,0.32);">Vite</span></div>
+          <div class="footer">
+            <span class="meta-l">Personal · 2D Pixel Horror Game</span>
+            <span class="meta-r">Play Now ↗</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
