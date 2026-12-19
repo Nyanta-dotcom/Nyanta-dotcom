@@ -1,6 +1,6 @@
 <!-- Thay mọi chỗ [TRONG NGOẶC VUÔNG] bằng thông tin thật của bạn -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:20232A&height=200&section=header&text=Hi%20there%2C%20I%27m%20Tu%E1%BA%A5n%20H%C6%B0ng%20%F0%9F%91%8B&fontSize=36&fontColor=ffffff&animation=fadeIn" width="100%" alt="header" />
+<a href="https://github.com/Nyanta-dotcom"><img src="svg/banner.svg" width="100%" alt="Tuấn Hưng banner" /></a>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%40+VNUK;[Full-stack+developer];[Luôn+học+hỏi+công+nghệ+mới]" alt="typing" />
