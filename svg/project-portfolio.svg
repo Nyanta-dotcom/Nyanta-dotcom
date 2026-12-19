@@ -95,10 +95,10 @@
         </div>
 
         <div class="bottom">
-          <div class="tags"><span class="tag" style="background:rgba(227,79,38,0.16); color:#F59A7E; border-color:rgba(227,79,38,0.30);">HTML</span><span class="tag" style="background:rgba(56,189,248,0.14); color:#7DD3FC; border-color:rgba(56,189,248,0.28);">Tailwind CSS</span></div>
+          <div class="tags"><span class="tag" style="background:rgba(97,218,251,0.14); color:#7CE2FE; border-color:rgba(97,218,251,0.28);">React</span><span class="tag" style="background:rgba(130,116,255,0.16); color:#B5ACFF; border-color:rgba(130,116,255,0.32);">Vite</span><span class="tag" style="background:rgba(56,189,248,0.14); color:#7DD3FC; border-color:rgba(56,189,248,0.28);">Tailwind CSS</span></div>
           <div class="footer">
             <span class="meta-l">Personal · Portfolio</span>
-            <span class="meta-r">Source Code ↗</span>
+            <span class="meta-r">Live Site ↗</span>
           </div>
         </div>
       </div>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 156 46" width="156" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgPf" x1="0" y1="0" x2="156" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B2220"/>
+      <stop offset="100%" stop-color="#141A1D"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="154.5" height="44.5" rx="10" fill="url(#bgPf)" stroke="#3A423E" stroke-width="1.2"/>
+  <line x1="12" y1="1.5" x2="144" y2="1.5" stroke="#EDE7DC" stroke-opacity="0.09" stroke-width="1"/>
+  <!-- Accent bar -->
+  <rect x="10" y="13" width="3" height="20" rx="1.5" fill="#E2A857"/>
+  <!-- Globe icon -->
+  <circle cx="36.5" cy="23.5" r="9.5" stroke="#E2A857" stroke-width="1.9"/>
+  <ellipse cx="36.5" cy="23.5" rx="4.2" ry="9.5" stroke="#E2A857" stroke-width="1.6"/>
+  <line x1="27" y1="23.5" x2="46" y2="23.5" stroke="#E2A857" stroke-width="1.6"/>
+  <!-- Label -->
+  <text x="58" y="28.5" fill="#EDE7DC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.2">Portfolio</text>
+</svg>
