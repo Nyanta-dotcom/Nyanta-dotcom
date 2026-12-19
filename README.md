@@ -5,8 +5,10 @@
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nyanta-dotcom&label=Profile%20views&color=e2a857&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Nyanta-dotcom&label=Profile%20views&color=E2A857&style=flat-square" alt="Profile views" />
 </p>
+
+<p align="center"><img src="svg/divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">🙋 About Me</h2>
 
@@ -15,24 +17,28 @@
 - 🌱 Currently learning React, TypeScript and applied AI on the web.
 - 🤝 Open to team projects, hackathons and feedback on my code.
 
+<p align="center"><img src="svg/divider.svg" width="100%" alt="" /></p>
+
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-282C34?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-282C34?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-282C34?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Next.js-282C34?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vite-282C34?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-282C34?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/HTML5-282C34?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-282C34?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Python-282C34?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-282C34?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-282C34?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
-  <img src="https://img.shields.io/badge/Supabase-282C34?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Git-282C34?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/Vercel-282C34?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+  <img src="https://img.shields.io/badge/React-161A18?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-161A18?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-161A18?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Next.js-161A18?style=for-the-badge&logo=nextdotjs&logoColor=EDE7DC" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vite-161A18?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-161A18?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-161A18?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161A18?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Python-161A18?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-161A18?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-161A18?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/Supabase-161A18?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Git-161A18?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Vercel-161A18?style=for-the-badge&logo=vercel&logoColor=EDE7DC" alt="Vercel" />
 </p>
+
+<p align="center"><img src="svg/divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">🚀 Featured Projects</h2>
 
@@ -73,21 +79,27 @@
 
 <p align="right"><a href="https://github.com/Nyanta-dotcom?tab=repositories">View all repositories ➡️</a></p>
 
+<p align="center"><img src="svg/divider.svg" width="100%" alt="" /></p>
+
 <h2 align="center">🔥 GitHub Stats</h2>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nyanta-dotcom&show_icons=true&theme=react&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nyanta-dotcom&layout=compact&theme=react&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nyanta-dotcom&show_icons=true&bg_color=161A18&title_color=E2A857&text_color=EDE7DC&icon_color=E2A857&border_color=3A423E&border_radius=10&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nyanta-dotcom&layout=compact&bg_color=161A18&title_color=E2A857&text_color=EDE7DC&border_color=3A423E&border_radius=10" alt="Top languages" />
   <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nyanta-dotcom&theme=react&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nyanta-dotcom&background=161A18&border=3A423E&stroke=2D3431&ring=E2A857&fire=E2A857&currStreakNum=EDE7DC&sideNums=EDE7DC&currStreakLabel=E2A857&sideLabels=C9C4B9&dates=8F9894&border_radius=10" alt="GitHub streak" />
 </div>
+
+<p align="center"><img src="svg/divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">👽 Where to find me</h2>
 
 <div align="center">
-  <a href="https://www.facebook.com/nguyen.hung.932128"><img src="https://img.icons8.com/bubbles/100/000000/facebook-new.png" alt="Facebook" /></a>
-  <a href="https://www.linkedin.com/in/hung-nguyen-0b4410453/"><img src="https://img.icons8.com/bubbles/100/000000/linkedin.png" alt="LinkedIn" /></a>
-  <a href="mailto:hungba253@gmail.com"><img src="https://img.icons8.com/bubbles/100/000000/apple-mail.png" alt="Email" /></a>
+  <a href="https://www.facebook.com/nguyen.hung.932128"><img src="svg/social-facebook.svg" height="46" alt="Facebook" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/hung-nguyen-0b4410453/"><img src="svg/social-linkedin.svg" height="46" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:hungba253@gmail.com"><img src="svg/social-email.svg" height="46" alt="Email" /></a>
 </div>
 
 <br />

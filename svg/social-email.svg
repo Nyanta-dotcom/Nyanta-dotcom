@@ -1,0 +1,17 @@
+<svg viewBox="0 0 156 46" width="156" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgEm" x1="0" y1="0" x2="156" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B2220"/>
+      <stop offset="100%" stop-color="#141A1D"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="154.5" height="44.5" rx="10" fill="url(#bgEm)" stroke="#3A423E" stroke-width="1.2"/>
+  <line x1="12" y1="1.5" x2="144" y2="1.5" stroke="#EDE7DC" stroke-opacity="0.09" stroke-width="1"/>
+  <!-- Accent bar -->
+  <rect x="10" y="13" width="3" height="20" rx="1.5" fill="#E2A857"/>
+  <!-- Email icon -->
+  <rect x="26.5" y="16" width="21" height="16" rx="2.5" stroke="#E2A857" stroke-width="2"/>
+  <path d="M27.5 17.5L37 25L46.5 17.5" stroke="#E2A857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Label -->
+  <text x="63" y="28.5" fill="#EDE7DC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.2">Email</text>
+</svg>
