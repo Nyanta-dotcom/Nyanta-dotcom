@@ -2,7 +2,7 @@
 
 # 👋 Hi there, I'm Tuấn Hưng
 
-**[Ví dụ: Software Engineering student at VNUK University]** 🟠🔵🟢
+** Software Engineering student at VNUK University** 🟠🔵🟢
 
 [Một hai câu giới thiệu bản thân: bạn thích làm gì, đang học gì.]
 
