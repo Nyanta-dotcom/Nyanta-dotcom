@@ -1,8 +1,8 @@
 <!-- Thay mọi chỗ [TRONG NGOẶC VUÔNG] bằng thông tin thật của bạn -->
 
-# 👋 Hi there, I'm [Tên của bạn]!
+# 👋 Hi there, I'm [Tuấn Hưng]!
 
-**[Ví dụ: Software Engineering student at ABC University]** 🟠🔵🟢
+**[Ví dụ: Software Engineering student at VNUK University]** 🟠🔵🟢
 
 [Một hai câu giới thiệu bản thân: bạn thích làm gì, đang học gì.]
 
