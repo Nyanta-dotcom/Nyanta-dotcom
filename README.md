@@ -1,6 +1,6 @@
 <!-- Thay mọi chỗ [TRONG NGOẶC VUÔNG] bằng thông tin thật của bạn -->
 
-# 👋 Hi there, I'm [Tuấn Hưng]!
+# 👋 Hi there, I'm Tuấn Hưng
 
 **[Ví dụ: Software Engineering student at VNUK University]** 🟠🔵🟢
 
