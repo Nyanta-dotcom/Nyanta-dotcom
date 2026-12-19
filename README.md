@@ -1,50 +1,77 @@
-<!-- Thay mọi chỗ [TRONG NGOẶC VUÔNG] bằng thông tin thật của bạn -->
-
 <a href="https://github.com/Nyanta-dotcom"><img src="svg/banner.svg" width="100%" alt="Tuấn Hưng banner" /></a>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%40+VNUK;[Full-stack+developer];[Luôn+học+hỏi+công+nghệ+mới]" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%40+VNUK;Learning+to+code+better+every+day;React+%C2%B7+TypeScript+%C2%B7+AI+on+the+web" alt="typing" />
 </div>
 
-<p align="center">[Một hai câu giới thiệu bản thân: bạn thích làm gì, đang học gì.]</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Nyanta-dotcom&label=Profile%20views&color=61dafb&style=flat-square" alt="Profile views" />
+</p>
+
+<h2 align="center">🙋 About Me</h2>
+
+- 🎓 Software Engineering student at **VNUK University**, Da Nang, Vietnam.
+- 💡 I want to become a better programmer every day by building real projects, not just finishing exercises.
+- 🌱 Currently learning React, TypeScript and applied AI on the web.
+- 🤝 Open to team projects, hackathons and feedback on my code.
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-282C34?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-282C34?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-282C34?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-282C34?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-282C34?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-282C34?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-282C34?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-282C34?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/TypeScript-282C34?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-282C34?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Next.js-282C34?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vite-282C34?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-282C34?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-282C34?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-282C34?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Python-282C34?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-282C34?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-282C34?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/Supabase-282C34?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
   <img src="https://img.shields.io/badge/Git-282C34?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-282C34?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/MySQL-282C34?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-282C34?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-282C34?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Firebase-282C34?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Figma-282C34?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
+  <img src="https://img.shields.io/badge/Vercel-282C34?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
 </p>
 
 <h2 align="center">🚀 Featured Projects</h2>
 
-<!-- Cách nhanh nhất: Pin repo trên trang profile. Bảng dưới là tuỳ chọn. -->
-| Project | Mô tả | Công nghệ |
-|---|---|---|
-| [**SignLingo**](https://github.com/Nyanta-dotcom/SignLingo) | [Mô tả ngắn] | [Công nghệ] |
-| [**[Dự án 2]**](https://github.com/Nyanta-dotcom/REPO_2) | [Mô tả ngắn] | [Công nghệ] |
-| [**[Dự án 3]**](https://github.com/Nyanta-dotcom/REPO_3) | [Mô tả ngắn] | [Công nghệ] |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>VNUK TEAM • ON-DEVICE AI</code></sub>
+      <h3><a href="https://signlingo-vn.vercel.app">SignLingo AI</a></h3>
+      <p>Duolingo-style web app for learning the American Sign Language alphabet with your webcam. Hand signs are scored by AI right in the browser, so the camera feed never leaves your device.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>MediaPipe</code> <code>ONNX Runtime</code> <code>Supabase</code></p>
+      <p><a href="https://signlingo-vn.vercel.app">🌐 Live demo</a> · <a href="https://github.com/Nyanta-dotcom/SignLingo">💻 Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>DESIGN THINKING • VNUK InTE 2026</code></sub>
+      <h3><a href="https://uniwork-safe.vercel.app">UniWork Safe</a></h3>
+      <p>Demo platform that helps students find safe part-time jobs near campus: job vetting, a one-page work agreement, and a planner that balances work hours with the class schedule.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://uniwork-safe.vercel.app">🌐 Live demo</a> · <a href="https://github.com/Nyanta-dotcom/UniworkSafe">💻 Source</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>PERSONAL • 2D PIXEL HORROR GAME</code></sub>
+      <h3><a href="https://diem-danh-7-ngay-dem.vercel.app">Sông Hàn: Bảy Đêm</a></h3>
+      <p>Vietnamese detective horror game in the browser. Find clues while the lights are on, hide when they go out. Pixel art and sound are generated entirely in code, no libraries.</p>
+      <p><code>JavaScript</code> <code>Web Audio API</code> <code>Vite</code></p>
+      <p><a href="https://diem-danh-7-ngay-dem.vercel.app">🌐 Play now</a> · <a href="https://github.com/Nyanta-dotcom/diem-danh-7-ngay-dem">💻 Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>PERSONAL • PORTFOLIO</code></sub>
+      <h3><a href="https://github.com/Nyanta-dotcom/Nyanta.github.io">My Portfolio</a></h3>
+      <p>My personal portfolio website introducing myself and my work as a web developer.</p>
+      <p><code>HTML</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://github.com/Nyanta-dotcom/Nyanta.github.io">💻 Source</a></p>
+    </td>
+  </tr>
+</table>
 
 <p align="right"><a href="https://github.com/Nyanta-dotcom?tab=repositories">View all repositories ➡️</a></p>
-
-<h2 align="center">📝 My Recent Articles</h2>
-
-- [[Tiêu đề bài viết 1]](https://LINK_BAI_VIET_1)
-- [[Tiêu đề bài viết 2]](https://LINK_BAI_VIET_2)
-- [[Tiêu đề bài viết 3]](https://LINK_BAI_VIET_3)
 
 <h2 align="center">🔥 GitHub Stats</h2>
 
