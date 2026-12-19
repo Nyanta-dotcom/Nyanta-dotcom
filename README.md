@@ -58,9 +58,9 @@
 <h2 align="center">👽 Where to find me</h2>
 
 <div align="center">
-  <a href="https://facebook.com/[FACEBOOK]"><img src="https://img.icons8.com/bubbles/100/000000/facebook-new.png" alt="Facebook" /></a>
-  <a href="https://www.linkedin.com/in/[LINKEDIN]"><img src="https://img.icons8.com/bubbles/100/000000/linkedin.png" alt="LinkedIn" /></a>
-  <a href="mailto:[EMAIL]"><img src="https://img.icons8.com/bubbles/100/000000/apple-mail.png" alt="Email" /></a>
+  <a href="https://www.facebook.com/nguyen.hung.932128"><img src="https://img.icons8.com/bubbles/100/000000/facebook-new.png" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/hung-nguyen-0b4410453/"><img src="https://img.icons8.com/bubbles/100/000000/linkedin.png" alt="LinkedIn" /></a>
+  <a href="mailto:hungba253@gmail.com"><img src="https://img.icons8.com/bubbles/100/000000/apple-mail.png" alt="Email" /></a>
 </div>
 
 <h2 align="center">📑 Quote of the day</h2>
