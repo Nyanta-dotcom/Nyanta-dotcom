@@ -1,11 +1,11 @@
-<a href="https://github.com/Nyanta-dotcom"><img src="svg/banner.svg" width="100%" alt="Tuấn Hưng banner" /></a>
+<a href="https://github.com/Nyanta-dotcom"><img src="svg/banner.svg" width="100%" alt="Tuan Hung (Nyanta) banner" /></a>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%40+VNUK;Learning+to+code+better+every+day;React+%C2%B7+TypeScript+%C2%B7+AI+on+the+web" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E2A857&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%40+VNUK;Learning+to+code+better+every+day;React+%C2%B7+TypeScript+%C2%B7+AI+on+the+web" alt="typing" />
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nyanta-dotcom&label=Profile%20views&color=61dafb&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Nyanta-dotcom&label=Profile%20views&color=e2a857&style=flat-square" alt="Profile views" />
 </p>
 
 <h2 align="center">🙋 About Me</h2>
@@ -90,10 +90,6 @@
   <a href="mailto:hungba253@gmail.com"><img src="https://img.icons8.com/bubbles/100/000000/apple-mail.png" alt="Email" /></a>
 </div>
 
-<h2 align="center">📑 Quote of the day</h2>
+<br />
 
-<p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=react&animation=grow_out_in" alt="Quote" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:20232A,100:61DAFB&height=120&section=footer" width="100%" alt="footer" />
+<a href="https://github.com/Nyanta-dotcom"><img src="svg/footer-banner.svg" width="100%" alt="Tuan Hung footer banner" /></a>
