@@ -16,7 +16,7 @@
 - Focused on becoming a stronger engineer every day by **building real-world projects**, not just finishing exercises.
 - Currently working with **React**, **TypeScript**, and **applied AI on the web**.
 - Open to **team projects**, **hackathons**, and constructive feedback on my code.
-- Portfolio: [nyanta-dotcom.github.io/Nyanta.github.io](https://nyanta-dotcom.github.io/Nyanta.github.io/)
+- Portfolio: [nyanta-dotcom.github.io](https://nyanta-dotcom.github.io/)
 - Contact: [hungba253@gmail.com](mailto:hungba253@gmail.com)
 
 ---
@@ -50,7 +50,7 @@
   <a href="https://uniwork-safe.vercel.app"><img src="svg/project-uniwork.svg" width="49%" alt="UniWork Safe" /></a>
   <br />
   <a href="https://diem-danh-7-ngay-dem.vercel.app"><img src="svg/project-songhan.svg" width="49%" alt="Sông Hàn: Bảy Đêm" /></a>
-  <a href="https://nyanta-dotcom.github.io/Nyanta.github.io/"><img src="svg/project-portfolio.svg" width="49%" alt="My Portfolio" /></a>
+  <a href="https://nyanta-dotcom.github.io/"><img src="svg/project-portfolio.svg" width="49%" alt="My Portfolio" /></a>
 </p>
 
 <p align="left">
@@ -59,7 +59,7 @@
     <a href="https://github.com/Nyanta-dotcom/SignLingo">SignLingo AI</a> ·
     <a href="https://github.com/Nyanta-dotcom/UniworkSafe">UniWork Safe</a> ·
     <a href="https://github.com/Nyanta-dotcom/diem-danh-7-ngay-dem">Sông Hàn: Bảy Đêm</a> ·
-    <a href="https://github.com/Nyanta-dotcom/Nyanta.github.io">My Portfolio</a>
+    <a href="https://github.com/Nyanta-dotcom/Nyanta-dotcom.github.io">My Portfolio</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
     <a href="https://github.com/Nyanta-dotcom?tab=repositories">View all repositories →</a>
   </sub>
@@ -81,7 +81,7 @@
 ### Connect
 
 <p align="left">
-  <a href="https://nyanta-dotcom.github.io/Nyanta.github.io/"><img src="svg/social-portfolio.svg" height="42" alt="Portfolio" /></a>
+  <a href="https://nyanta-dotcom.github.io/"><img src="svg/social-portfolio.svg" height="42" alt="Portfolio" /></a>
   &nbsp;
   <a href="https://www.facebook.com/nguyen.hung.932128"><img src="svg/social-facebook.svg" height="42" alt="Facebook" /></a>
   &nbsp;
