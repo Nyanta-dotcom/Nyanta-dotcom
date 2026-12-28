@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Profile cards
 
 on:
   schedule:
@@ -18,6 +18,20 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=#F0BD68&color_dots=#23282D,#4F5A3C,#7B8460,#C79A4E,#F6D08E
+      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide=stars&icon_color=9FB07A&ring_color=F0BD68&bg_color=23282D&title_color=F0BD68&text_color=E6D8BF&border_color=4B5153
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=cmake&card_width=467&bg_color=23282D&title_color=F0BD68&text_color=E6D8BF&border_color=4B5153
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
