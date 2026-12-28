@@ -2,8 +2,8 @@
 
 # <img src="svg/monogram.svg" width="36" align="absmiddle" alt="TH monogram" />&nbsp;&nbsp;Hi, I'm Nguyễn Tuấn Hưng
 
-<img align="right" width="52%" src="https://github-readme-stats.vercel.app/api?username=Nyanta-dotcom&show_icons=true&hide=stars&icon_color=9FB07A&ring_color=F0BD68&bg_color=23282D&title_color=F0BD68&text_color=E6D8BF&border_color=4B5153" alt="GitHub stats" />
-<img align="right" width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nyanta-dotcom&layout=compact&langs_count=6&hide=cmake&card_width=467&bg_color=23282D&title_color=F0BD68&text_color=E6D8BF&border_color=4B5153" alt="Most used languages" />
+<img align="right" width="52%" src="https://raw.githubusercontent.com/Nyanta-dotcom/Nyanta-dotcom/output/stats.svg" alt="GitHub stats" />
+<img align="right" width="52%" src="https://raw.githubusercontent.com/Nyanta-dotcom/Nyanta-dotcom/output/top-langs.svg" alt="Most used languages" />
 <img align="right" width="52%" src="https://streak-stats.demolab.com/?user=Nyanta-dotcom&card_height=170&background=23282D&border=4B5153&stroke=4B5153&ring=F0BD68&fire=D9705C&currStreakNum=F4EAD2&sideNums=F0BD68&currStreakLabel=F0BD68&sideLabels=E6D8BF&dates=A9A48E" alt="GitHub streak" />
 
 I'm a Software Engineering student at **VNUK University** in Da Nang, Vietnam. I learn best by building real projects that people can open and use, and I want to become a stronger engineer every day.
